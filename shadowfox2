@@ -1,0 +1,43 @@
+# Skincare E-Commerce Storefront
+
+## Project Description
+
+The Skincare E-Commerce Storefront is an intermediate-level frontend development project designed to create a modern and attractive online shopping experience for a skincare brand.
+
+The main objective of this project is to develop a brand-focused e-commerce website where users can browse skincare products, view product details, add products to their cart, and manage their shopping cart.
+
+## Main Features
+
+1. **Homepage:** Displays the brand identity, promotional banners, featured products, and navigation menu.
+2. **Product Listing Page:** Shows different skincare products with images, names, prices, and shopping options.
+3. **Product Detail Page:** Provides complete product information, descriptions, benefits, prices, and quantity selection.
+4. **Shopping Cart:** Allows users to add, remove, and update product quantities.
+5. **Price Calculation:** Automatically calculates the total price of products in the cart.
+6. **Responsive Design:** Supports desktop, tablet, and mobile devices.
+
+## Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript
+- JSON / Mock Product Data
+- GitHub
+- GitHub Pages
+
+## Design Approach
+
+The website uses a modern skincare-inspired design with soft colors, attractive product images, clean typography, and organized layouts.
+
+The brand theme is designed to provide a premium and user-friendly shopping experience.
+
+## User Experience
+
+The storefront provides simple navigation, clear product presentation, accessible shopping buttons, and an easy cart management experience.
+
+## Frontend Functionality
+
+JavaScript is used to implement product interactions, add-to-cart functionality, quantity updates, product removal, and automatic price calculation.
+
+## Conclusion
+
+This project helped me improve my frontend development skills, creative UI design, responsive layouts, JavaScript functionality, and understanding of e-commerce user experiences.
